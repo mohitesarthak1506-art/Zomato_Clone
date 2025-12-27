@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurants | Zomato</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #fafafa;
+}
+
+
+header {
+    background-color: #e23744;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #FFF;
+    font-weight: 900;
+}
+
+nav ul li a:hover {
+    color: #FFF;
+}
+
+
+h1 {
+    text-align: center;
+    margin: 40px 0;
+    color: #e23744;
+    font-size: 36px;
+}
+
+
+.restaurant-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    padding: 40px 70px;
+}
+
+
+.restaurant-card {
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.restaurant-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 35px rgba(0,0,0,0.15);
+}
+
+.restaurant-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+
+.restaurant-info {
+    padding: 15px 18px;
+}
+
+.restaurant-info h3 {
+    font-size: 18px;
+    margin-bottom: 6px;
+}
+
+.restaurant-info p {
+    font-size: 14px;
+    color: #666;
+}
+
+.stars {
+    color: #f4b400;
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+.rating {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .restaurant-container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+}
+
+    </style>
+   
+</head>
+<body>
+
+
+ <header>
+        <div class="logo">
+            <img src="zomato.avif" alt="Zomato logo" style="width:200px;">
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="ZOMATO.html">Home</a></li>
+                <li><a href="investor.html">Investor Relations</a></li>
+                <li><a href="restaurant.html">Add Restaurant</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="sign.html">Sign Up</a></li>
+                
+            </ul>
+        </nav>
+    </header>
+
+<h1>Popular Restaurants Near You</h1>
+
+
+<div class="restaurant-container">
+
+    <div class="restaurant-card">
+        <img src="r1.jpg">
+        <div class="restaurant-info">
+            <h3>The Spice Villa</h3>
+            <p>Indian, Chinese</p>
+            <div class="stars">★★★★★</div>
+            <div class="rating">5.0</div>
+        </div>
+    </div>
+
+    <div class="restaurant-card">
+        <img src="r2.jpg">
+        <div class="restaurant-info">
+            <h3>Urban Biryani</h3>
+            <p>Biryani, Mughlai</p>
+            <div class="stars">★★★★☆</div>
+            <div class="rating">4.6</div>
+        </div>
+    </div>
+
+    <div class="restaurant-card">
+        <img src="r3.jpg">
+        <div class="restaurant-info">
+            <h3>Café Brew</h3>
+            <p>Café, Beverages</p>
+            <div class="stars">★★★★☆</div>
+            <div class="rating">4.3</div>
+        </div>
+    </div>
+
+    <div class="restaurant-card">
+        <img src="r4.jpg">
+        <div class="restaurant-info">
+            <h3>Pizza Corner</h3>
+            <p>Italian, Fast Food</p>
+            <div class="stars">★★★☆☆</div>
+            <div class="rating">3.9</div>
+        </div>
+    </div>
+
+    <div class="restaurant-card">
+        <img src="r5.jpg">
+        <div class="restaurant-info">
+            <h3>Street Treats</h3>
+            <p>Street Food</p>
+            <div class="stars">★★★☆☆</div>
+            <div class="rating">3.6</div>
+        </div>
+    </div>
+
+    <div class="restaurant-card">
+        <img src="r6.jpg">
+        <div class="restaurant-info">
+            <h3>Royal Thali</h3>
+            <p>North Indian</p>
+            <div class="stars">★★★★☆</div>
+            <div class="rating">4.4</div>
+        </div>
+    </div>
+
+    <div class="restaurant-card">
+        <img src="r7.jpg">
+        <div class="restaurant-info">
+            <h3>Burger Hub</h3>
+            <p>Burgers, Fast Food</p>
+            <div class="stars">★★★☆☆</div>
+            <div class="rating">3.7</div>
+        </div>
+    </div>
+
+    <div class="restaurant-card">
+        <img src="r8.jpg">
+        <div class="restaurant-info">
+            <h3>Sweet Cravings</h3>
+            <p>Desserts, Bakery</p>
+            <div class="stars">★★★★☆</div>
+            <div class="rating">4.1</div>
+        </div>
+    </div>
+
+    <div class="restaurant-card">
+        <img src="r9.jpg">
+        <div class="restaurant-info">
+            <h3>Green Bowl</h3>
+            <p>Healthy, Salads</p>
+            <div class="stars">★★★★☆</div>
+            <div class="rating">4.0</div>
+        </div>
+    </div>
+
+    <div class="restaurant-card">
+        <img src="r10.avif">
+        <div class="restaurant-info">
+            <h3>Midnight Bites</h3>
+            <p>Snacks, Fast Food</p>
+            <div class="stars">★★★☆☆</div>
+            <div class="rating">3.4</div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
